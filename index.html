@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuclear Fission Simulation</title>
+    <script>
+        function simulateFission() {
+            // Simulate some nuclear fission process
+            let neutrons = 3;
+            let atoms = 100;
+            let reactions = 0;
+
+            for (let i = 0; i < atoms; i++) {
+                if (Math.random() < 0.1) { // 10% chance of fission
+                    reactions += neutrons;
+                }
+            }
+            return reactions;
+        }
+
+        function runSimulation() {
+            let totalReactions = simulateFission();
+            alert('Total fission reactions: ' + totalReactions);
+        }
+    </script>
+</head>
+<body>
+    <h1>Nuclear Fission Simulation</h1>
+    <button onclick="runSimulation()">Run Simulation</button>
+</body>
+</html>
